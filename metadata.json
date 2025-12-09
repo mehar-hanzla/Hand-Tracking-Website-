@@ -1,0 +1,7 @@
+{
+  "name": "EtherFlow - Interactive Particle Field",
+  "description": "A high-performance 3D particle system that reacts to hand movements in real-time using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
